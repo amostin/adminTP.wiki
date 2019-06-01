@@ -1,4 +1,4 @@
-[1. Accueil](https://github.com/amostin/adminTP/wiki)
+1. Accueil
 2. Service DNS
     1. Installation
     2. Configuration
