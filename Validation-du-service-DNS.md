@@ -1,2 +1,1 @@
-Comment s’assurer qu’il fonctionne (procédure de validation voire
-infrastucture de monitoring)
+Comment s’assurer qu’il fonctionne (procédure de validation)
